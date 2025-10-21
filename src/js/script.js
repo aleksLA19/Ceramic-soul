@@ -37,3 +37,8 @@ if (isOpen) {
     console.log("Shop is closed");
 }
 
+const vase = document.querySelector(".git__vase");
+
+vase.addEventListener("click", () => {
+    console.log(vase);
+});
