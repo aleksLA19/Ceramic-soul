@@ -7,9 +7,6 @@
     h3 {
             margin: 0;
         }
-    &__interactive {
-        margin-top: 40px;
-    }
     &__title {
         font-weight: 500;
         font-style: Medium;
@@ -19,61 +16,8 @@
         color: $Light;
         margin: 40px 0 40px 0;
     }
-    &__link {
-        font-weight: 400;   
-        font-size: 16px;
-        line-height: 100%;
-        color: $Light;
-        text-decoration: none;
-    }
-    &__search {
-        display: flex;
-        justify-content: flex-start;
-        gap: 66px;
-    }
-    &___input {
-        width: 100%;
-        padding: 10px 15px;
-        color: $dark;
-        border: 1px solid #E2E1E5;
-        border-radius: 2px;
-        background-color: #fff;
-        height: 32px;
-    }
-    &__input-block {
-        width: 100%;
-        padding: 10px 15px;
-        color: $dark;
-        border: 1px solid #E2E1E5;
-        border-radius: 2px;
-        background-color: #fff;
-        height: 32px;
-    }
-    &__fieldset {
-        border: none;
-        margin: 0;
-        padding: 0;
-    }
-    &__icons {
-        display: flex;
-        gap: 12px;
-    }
-    &__check-block {
-        display: flex;
-        align-items: center;
-        margin-top: 20px;
-        a {
-            color: #A22DC6;
-            text-decoration: none;
-            margin-left: 2px;
-        }
-    }
-    &__checkbox {
-        margin-right: 15px;
-        width: 15px;
-        height: 15px;
-        border: 1px solid $Light;
-        background-color: $dark;
+    &__interactive {
+        margin-top: 40px;
     }
     &__label {
         margin-top: 20px;
@@ -98,8 +42,30 @@
             color: $ui-active;
         }
     }
+    &__check-block {
+        display: flex;
+        align-items: center;
+        margin-top: 20px;
+        a {
+            color: #A22DC6;
+            text-decoration: none;
+            margin-left: 2px;
+        }
+    }
+    &__checkbox {
+        margin-right: 15px;
+        width: 15px;
+        height: 15px;
+        border: 1px solid $Light;
+        background-color: $dark;
+    }
     &__btn {
         margin-top: 20px;
+    }
+    &__search {
+        display: flex;
+        justify-content: flex-start;
+        gap: 66px;
     }
     &__container {
         display: flex;
@@ -109,6 +75,17 @@
         display: flex;
         flex-direction: column;
         gap: 20px;
+    }
+    &__link {
+        font-weight: 400;   
+        font-size: 16px;
+        line-height: 100%;
+        color: $Light;
+        text-decoration: none;
+    }
+    &__icons {
+        display: flex;
+        gap: 12px;
     }
 }
 .line {
