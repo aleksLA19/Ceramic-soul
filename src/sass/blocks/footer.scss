@@ -1,0 +1,126 @@
+@use "/src/sass/base/variables.scss" as *;
+@use "/src/sass/base/mixins.scss" as *;
+
+.footer {
+    background-color: $dark;
+    padding-top: 50px;
+    h3 {
+            margin: 0;
+        }
+    &__interactive {
+        margin-top: 40px;
+    }
+    &__title {
+        font-weight: 500;
+        font-style: Medium;
+        font-size: 16px;
+        line-height: 100%;
+        text-transform: uppercase;
+        color: $Light;
+        margin: 40px 0 40px 0;
+    }
+    &__link {
+        font-weight: 400;   
+        font-size: 16px;
+        line-height: 100%;
+        color: $Light;
+        text-decoration: none;
+    }
+    &__search {
+        display: flex;
+        justify-content: flex-start;
+        gap: 66px;
+    }
+    &___input {
+        width: 100%;
+        padding: 10px 15px;
+        color: $dark;
+        border: 1px solid #E2E1E5;
+        border-radius: 2px;
+        background-color: #fff;
+        height: 32px;
+    }
+    &__input-block {
+        width: 100%;
+        padding: 10px 15px;
+        color: $dark;
+        border: 1px solid #E2E1E5;
+        border-radius: 2px;
+        background-color: #fff;
+        height: 32px;
+    }
+    &__fieldset {
+        border: none;
+        margin: 0;
+        padding: 0;
+    }
+    &__icons {
+        display: flex;
+        gap: 12px;
+    }
+    &__check-block {
+        display: flex;
+        align-items: center;
+        margin-top: 20px;
+        a {
+            color: #A22DC6;
+            text-decoration: none;
+            margin-left: 2px;
+        }
+    }
+    &__checkbox {
+        margin-right: 15px;
+        width: 15px;
+        height: 15px;
+        border: 1px solid $Light;
+        background-color: $dark;
+    }
+    &__label {
+        margin-top: 20px;
+        display: block;
+        color: $Light;
+        font-weight: 400;
+        font-size: 14px;
+        line-height: 28px;
+        span {
+            font-weight: 400;
+            font-size: 16px;
+            line-height: 100%;
+        }
+    }
+    &__input {
+        margin-top: 40px;
+        width: 293px;
+        height: 17px;
+        background-color: $dark;
+        border: none;
+        &::placeholder {
+            color: $ui-active;
+        }
+    }
+    &__btn {
+        margin-top: 20px;
+    }
+    &__container {
+        display: flex;
+        flex-direction: column;
+    }
+    .title-link {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+    }
+}
+.line {
+    margin-top: 15px;
+    width: 293px;
+    border: 1px solid var(--ui-active, #D9D9D9)
+}
+
+.Copyright {
+    padding: 42px 0 50px 0;
+    text-align: center;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 100%;
+}
