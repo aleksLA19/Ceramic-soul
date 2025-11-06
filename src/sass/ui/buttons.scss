@@ -23,6 +23,15 @@
     }
 }
 
+.btm-last {
+    @include button;
+    width: 90px;
+    height: 40px;
+    font-size: 16px;
+    color: $Light;
+    border-color: $Light;
+}
+
 @media screen and (min-width: 1200px) {
     .btn-default {
         &:hover {
