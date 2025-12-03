@@ -1,0 +1,90 @@
+@use "/src/sass/base/variables.scss" as *;
+
+.catalog {
+    padding-top: 50px;
+    &__title {
+        margin-top: 60px;
+    }
+    &__tabs {
+        display: flex;
+        column-gap: 50px;
+        row-gap: 13px;
+        flex-wrap: wrap;
+        margin-top: 60px;
+        border: 1px solid $dark;
+        padding: 13px 25px;
+    }
+    &__tab {
+        position: relative;
+        border: none;
+        background: none;
+        padding: 0;
+        color: #000;
+        font-weight: 500;
+        font-style: Medium;
+        font-size: 20px;
+        line-height: 100%;
+        letter-spacing: 0%;
+        text-transform: uppercase;
+        &_active::before {
+            content: '';
+            position: absolute;
+            width: 100%;
+            height: 1px;
+            background-color: #000;
+            bottom: -1px;
+        }
+    }
+    &__content {
+        margin-top: 60px;
+        &-item {
+            width: 340px;
+            height: 275px;
+            border: 1px solid $dark;
+            box-shadow: 5px 5px 10px 0px #00000040;
+        }
+        &-text {
+            padding: 11px 12px;
+            font-weight: 500;
+            font-style: Medium;
+            font-size: 16px;
+            line-height: 100%;
+            letter-spacing: 0%;
+            line-height: 24px;
+        }
+    }
+    &__line {
+        display: none;
+        position: relative;
+        span {
+            width: 200px;
+            border: 1px solid $dark;
+            position: absolute;
+            top: 160px;
+            &:nth-child(1) {
+                transform: translateY(-100px) rotate(0deg);
+                }
+            &:nth-child(2) {
+                transform: translateX(-100px) rotate(90deg);
+            }
+        }
+    }
+}
+
+@media screen and (min-width: 768px) {
+    .catalog {
+        &__content {
+            margin: 70px 10px 0;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+        &__tabs {
+            width: 460px;
+            height: 50px;
+        }
+        &__line {
+            display: block;
+        }
+    }
+}
