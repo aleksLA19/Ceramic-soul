@@ -3,7 +3,10 @@
 
 .footer {
     background-color: $dark;
-    padding-top: 50px;
+    // padding-top: 50px;
+    h2 {
+            padding-top: 50px;
+        }
     h3 {
             margin: 0;
         }
