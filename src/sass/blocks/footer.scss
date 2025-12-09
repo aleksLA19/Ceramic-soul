@@ -3,13 +3,15 @@
 
 .footer {
     background-color: $dark;
-    // padding-top: 50px;
-    h2 {
-            padding-top: 50px;
-        }
-    h3 {
-            margin: 0;
-        }
+    padding: 50px 0;
+    &__newsletter {
+        font-weight: 500;
+        font-style: Medium;
+        font-size: 16px;
+        line-height: 100%;
+        text-transform: uppercase;
+        color: $Light;
+    }
     &__title {
         font-weight: 500;
         font-style: Medium;
@@ -17,7 +19,7 @@
         line-height: 100%;
         text-transform: uppercase;
         color: $Light;
-        margin: 40px 0;
+        margin-top: 40px;
     }
     &__interactive {
         margin-top: 40px;
@@ -37,29 +39,43 @@
     }
     &__input {
         margin-top: 40px;
+        display: block;
         width: 293px;
-        height: 17px;
-        background-color: $dark;
+        padding-bottom: 15px;
+        background-color: transparent;
+        box-shadow: none;
         border: none;
+        border-bottom: 1px solid $ui-active;
+        font-size: 14px;
+        font-style: normal;
+        font-weight: 400;
+        line-height: normal;
+        color: $ui-active;
         &::placeholder {
+            font-size: 14px;
+            font-style: normal;
+            font-weight: 400;
+            line-height: normal;
             color: $ui-active;
         }
     }
     &__check-block {
         display: flex;
         align-items: center;
+        margin-top: 20px;
+        color: $Light;
+        font-size: 14px;
+        font-style: normal;
+        font-weight: 400;
+        line-height: 28px;
         a {
             color: #A22DC6;
             text-decoration: none;
-            margin-left: 2px;
+            margin-left: 3px;
         }
     }
     &__checkbox {
         margin-right: 15px;
-        width: 15px;
-        height: 15px;
-        border: 1px solid $Light;
-        background-color: $dark;
     }
     &__btn {
         margin-top: 20px;
@@ -73,31 +89,44 @@
         display: flex;
         flex-direction: column;
     }
-    .title-link {
-        display: flex;
-        flex-direction: column;
-        gap: 20px;
+    &__nav {
+        margin-top: 40px;
+        ul {
+            row-gap: 20px;
+            display: flex;
+            flex-direction: column;
+            padding: 0;
+            list-style-type: none;
+        }
     }
     &__link {
-        font-weight: 400;   
-        font-size: 16px;
-        line-height: 100%;
-        color: $Light;
-        text-decoration: none;
+        a {
+            color: $Light;
+            font-size: 16px;
+            font-style: normal;
+            font-weight: 400;
+            line-height: normal;
+            text-decoration: none;
+        }
     }
     &__icons {
+        margin-top: 40px;
         width: 100px;
         display: flex;
         gap: 12px;
+        padding: 0;
+        list-style-type: none;
+        a {
+            display: block;
+            color: $Light;
+            text-decoration: none;
+            font-size: 24px;
+        }
     }
-}
-.line {
-    margin-top: 15px;
-    width: 293px;
-    border: 1px solid var(--ui-active, #D9D9D9)
 }
 
 .Copyright {
+    color: $Light;
     padding: 40px 0 50px 0;
     text-align: center;
     font-weight: 400;
@@ -109,12 +138,11 @@
     .footer {
         &__info {
             display: flex;
-            justify-content: flex-start;
             gap: 66px;
         }
         &__contacts {
             display: flex;
-            gap: 197px;
+            gap: 193px;
         }
     }
 }
@@ -123,7 +151,10 @@
    .footer {
         &__e-mail {
             display: flex;
-            gap: 164px;
+            gap: 127px;
+        }
+        &__nav {
+            margin-top: 0;
         }
         &__title {
             margin: 0 0 40px 0;
@@ -144,10 +175,10 @@
     .footer {
         padding-top: 80px;
         &__contacts {
-            gap: 315px;
+            gap: 310px;
         }
         &__e-mail {
-            gap: 315px;
+            gap: 310px;
         }
     }
     .Copyright {
