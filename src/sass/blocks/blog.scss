@@ -1,7 +1,7 @@
 @use "/src/sass/base/variables.scss" as*;
 
 .blog {
-    padding-top: 50px;
+    padding: 50px 0 60px 0;
     &__title {
         margin-top: 60px;
     }
@@ -49,12 +49,14 @@
         margin-top: 25px;
         padding: 0 25px 25px 25px;
         color: $dark;
-        font-weight: 400;
+        font-weight: 400px;
         font-style: Regular;
         font-size: 16px;
         line-height: 100%;
     }
     &__img {
+        object-fit: cover;
+        height: 241px;
         max-inline-size: calc(100% + 2px);
         transform: translateX(-1px) translateY(-1px);
     }
@@ -64,6 +66,7 @@
     .blog {
         &__wrapper {
             padding: 25px 25px 0 25px;
+            position: relative;
         }
         &__line {
             display: block;
@@ -76,6 +79,34 @@
                 gap: 0;
                 justify-content: space-between;
             }
+        }
+    }
+}
+
+@media screen and (min-width: 1200px) {
+    .blog {
+        &__wrapper {
+            gap: 50px;
+            align-items: flex-start;
+        }
+        &__card {
+            width: 520px;
+            min-height: 375px;
+        }
+    }
+}
+
+@media screen and (min-width: 1920px) {
+    .blog {
+        padding: 40px 0 100px 0;
+        &__wrapper {
+            align-items: stretch;
+        }
+        &__title {
+            margin-top: 100px;
+        }
+        &__card {
+            width: 670px;
         }
     }
 }
