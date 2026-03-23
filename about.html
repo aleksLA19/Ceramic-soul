@@ -95,9 +95,11 @@
                             </fieldset>
                             <label class="git__label" for="#">Your question</label>
                             <textarea class="git__textarea" name="question" id="question" placeholder="Question"></textarea>
+                            <div class="error-message"></div>
                             <label class="git__label git__check-block" for="checkbox"><input required class="git__checkbox"
                                     type="checkbox" id="checkbox">I agree with the <a href="#">terms</a>
                             </label>
+                            <div class="checkbox-error-message"></div>
                             <button class="btn-send git__btn">send request</button>
                         </form>
                     </div>
@@ -129,11 +131,13 @@
                                         and promotions</span></label>
                                 <input required class="footer__input" type="email" id="Email" name="Email"
                                     placeholder="Enter your e-mail">
+                                <div class="email-error-message"></div>
                                 <div class="line"></div>
                                 <label class="footer__label footer__check-block" for="checkbox">
                                     <input required class="footer__checkbox" type="checkbox" id="checkbox">I agree with the <a
                                         href="#">terms</a>
                                 </label>
+                                <div class="check-error-message"></div>
                             </form>
                             <button class="btm-last footer__btn">submit</button>
                         </div>
