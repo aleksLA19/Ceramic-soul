@@ -107,6 +107,18 @@ try {
         },
     ],{
         errorsContainer: document.querySelector('#question').parentElement.parentElement.querySelector(".checkbox-error-message"),
+    })
+    .onSuccess(( event ) => {
+        const form = event.currentTarget;
+        const formData = new FormData(from);
+
+        fetch('https://jsonplaceholder.typicode.com/posts', {
+            method: "POST",
+            body: formData,
+        }).then(res => res.json()).then(data => {
+            console.log('Success', data);
+            form.reset();
+        });
     });
 } catch (e) {}
 
@@ -130,5 +142,17 @@ try {
 		    },
 	],{
 		errorsContainer: document.querySelector("#footer__checkbox").parentElement.parentElement.querySelector(".check-error-message"),
-	});
+	})
+    .onSuccess(( event ) => {
+        const formFooter = event.currentTarget;
+        const formFooterData = new FormData(formFooter);
+
+        fetch('https://jsonplaceholder.typicode.com/posts', {
+            method: "POST",
+            body: formFooterData,
+        }).then(res => res.json()).then(data => {
+            console.log('Success', data);
+            formFooter.reset();
+        });
+    });
 } catch (e) {}
