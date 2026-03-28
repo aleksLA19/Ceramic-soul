@@ -43,6 +43,9 @@
             padding-left: 71px;
             text-align: left;
         }
+        &__cta {
+            animation: slideIn 3s;
+        }
     }
 }
 

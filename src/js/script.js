@@ -5,11 +5,10 @@ import JustValidate from 'just-validate';
 import Swiper from 'swiper';
 import { Navigation, Pagination } from 'swiper/modules';
 
-import 'swiper/css';
-import 'swiper/css/navigation';
-import 'swiper/css/pagination';
-import "../sass/style.scss";
-import { buildErrorMessage } from "vite";
+import "swiper/css";
+import "swiper/css/navigation";
+import "swiper/css/pagination";
+import "/src/sass/style.scss";
 
 const burger = document.querySelector(".burger"),
 	close = document.querySelector(".header__menu-close"),
